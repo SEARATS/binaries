@@ -6,10 +6,10 @@ Keel reads these snapshots when it checks code mods built for older game version
 | --- | --- | ---: |
 | 0.9.3-261116 | Steam public build 26712472 | 50,704 |
 
-Generate additional snapshots with the script in Keel. Use the full version string from the game log and supply a separate binaries checkout if needed.
+Generate additional snapshots with the script in Keel. Use the full version string from the game log and pass a separate checkout of this repository with `-HistoryRepo` if needed.
 
 ```powershell
-./tools/snapshot-methods.ps1 -BuildVersion '<full version>' -GameDir '<Sea Power install>' -BinariesRepo '<SEARATS/binaries checkout>'
+./tools/snapshot-methods.ps1 -BuildVersion '<full version>' -GameDir '<Sea Power install>' -HistoryRepo '<SEARATS/sp-method-history checkout>'
 ```
 
 Add new builds alongside existing snapshots. Keep game DLLs and raw IL out of this repository.
